@@ -61,8 +61,8 @@
       "Donnerstag": "08:00-12:00",
       "Freitag": "08:00-12:00",
       "Stand": "16.06.2026",
-      "lat": 48.8371058,
-      "lon": 12.9592967
+      "lat": 48.8371089,
+      "lon": 12.9593864
     },
     {
       "Name": "Sozialamt Deggendorf",
@@ -201,16 +201,6 @@
       "Stand": "20.06.2026",
       "lat": 48.8391497,
       "lon": 12.9600677
-    },
-    {
-      "Name": "IFP Schulungszentrum",
-      "Adresse": "Hindenburgstr. 33",
-      "Telefonnummer": "0991 3619310",
-      "E-Mail-Adresse": "deggendorf@ifp-fortbildung.de",
-      "Website": "https://www.ifpfortbildung.de/",
-      "Stand": "20.06.2026",
-      "lat": 48.8380047,
-      "lon": 12.9576201
     },
     {
       "Name": "DEB Deggendorf (Deutsches Erwachsenen-Bildungswerk)",
