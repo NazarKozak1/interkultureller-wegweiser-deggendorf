@@ -33,6 +33,22 @@
       "lon": 12.9617795
     },
     {
+      "Name": "Landratsamt Deggendorf / Ausländeramt",
+      "Adresse": "Herrenstraße 18",
+      "Telefonnummer": "0991 31000",
+      "E-Mail-Adresse": "poststelle@lra-deg.bayern.de",
+      "Website": "https://www.landkreis-deggendorf.de/",
+      "Beschreibung": "Hier können Sie als Migrant:in Ihren Aufenthaltstitel beantragen oder verlängern, Arbeitserlaubnisse regeln sowie Fragen zu Ihrem Aufenthaltsstatus klären.",
+      "Montag": "07:30-12:30",
+      "Dienstag": "07:30-12:30;13:30-16:00",
+      "Mittwoch": "07:30-12:30",
+      "Donnerstag": "07:30-17:00",
+      "Freitag": "07:30-12:00",
+      "Stand": "16.06.2026",
+      "lat": 48.8390813,
+      "lon": 12.9543235
+    },
+    {
       "Name": "Jobcenter Deggendorf",
       "Adresse": "Hindenburgstraße 32",
       "Telefonnummer": "0991 3101750",
