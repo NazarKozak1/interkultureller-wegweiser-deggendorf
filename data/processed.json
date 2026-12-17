@@ -1,6 +1,22 @@
 {
   "Behörden": [
     {
+      "Name": "Rathaus Deggendorf (Bürgeramt / Einwohnermeldeamt)",
+      "Adresse": "Franz-Josef-Strauß-Str. 3",
+      "Telefonnummer": "0991 29600",
+      "E-Mail-Adresse": "poststelle@deggendorf.de",
+      "Website": "https://www.deggendorf.de/",
+      "Beschreibung": "Hier können Sie als Migrant:in nach Ihrem Einzug Ihren Wohnsitz anmelden, eine Meldebescheinigung erhalten sowie wichtige lokale Anträge stellen.",
+      "Montag": "07:30-12:00;13:00-16:00",
+      "Dienstag": "08:00-16:00",
+      "Mittwoch": "08:00-12:00",
+      "Donnerstag": "08:00-16:00",
+      "Freitag": "08:00-12:00",
+      "Stand": "16.06.2026",
+      "lat": 48.8378038,
+      "lon": 12.963645
+    },
+    {
       "Name": "Polizei",
       "Adresse": "Hans-Krämer-Str. 65",
       "Telefonnummer": "0991 38960",
